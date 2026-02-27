@@ -11,7 +11,7 @@ class MainPage:
         if agree_button.is_visible():
             agree_button.click()
 
-    def click_page_name(self):
+    def click_menu(self):
         self.page.get_by_role("link", name="Menu", exact=True).click()
 
     def start_order(self):

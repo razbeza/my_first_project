@@ -10,8 +10,6 @@ class TestMainPage:
 
 
 
-
-
 from Starbucks_Project.Pages.find_a_store_page import FindAStorePage
 
 class TestFindAStorePage:
